@@ -2,7 +2,7 @@
 
 # Aymen Gharbi
 
-**Telecommunications & Cybersecurity Engineering**
+**Telecommunications & Cybersecurity Engineer**
 
 I explore how systems work, how security failures occur, and how engineering can make technology more resilient. My work connects networks, cloud infrastructure, security operations, software development and AI-assisted analysis through practical projects and documented experiments.
 
@@ -24,14 +24,6 @@ I explore how systems work, how security failures occur, and how engineering can
 
 <a href="https://github.com/Aym3nGharbi/AntiqueChain-DApp"><img src="assets/project-cards/antiquechain.svg" alt="AntiqueChain: an Ethereum registry of declared ownership history" width="560"></a>
 
-## Connected Security Engineering
-
-![Conceptual isometric modules connecting cloud infrastructure, networks, security operations and AI security research](assets/signal-flow.svg)
-
-**Cloud & Infrastructure · Networks & Systems · Security Operations · AI & Security Research**
-
-*These connected areas are represented as a conceptual architecture.*
-
 ## Technical Domains
 
 - **Cloud & Infrastructure Security:** Azure, Terraform, segmentation and identity-based access in the [Zero Trust project](https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure).
@@ -43,7 +35,13 @@ I explore how systems work, how security failures occur, and how engineering can
 
 ## Certifications & Credentials
 
-**Cisco Networking Academy — course credentials**
-
-- [CCNA: Introduction to Networks](https://www.credly.com/badges/7c03c1b6-bf8d-4311-91f7-f569ea4a2c0e/public_url) · Cisco
-- [CCNA: Switching, Routing, and Wireless Essentials](https://www.credly.com/badges/90685e40-1aa6-4b7e-82e4-edffe37c26d7/public_url) · Cisco
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://learn.microsoft.com/en-us/users/aymenghaebi-8184/credentials/8b96fe119cb6f1c7"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="88" alt="Microsoft Certified badge"><br><strong>Microsoft Certified: Security Operations Analyst Associate</strong></a><br>Microsoft · Professional certification</td>
+<td align="center" width="50%"><a href="https://www.credly.com/badges/a0dd6487-38ea-48de-9491-6ed0b05f9c47/public_url"><img src="https://images.credly.com/images/35985f2b-38d6-4b6f-8e63-42b17d3b5c69/linkedin_thumb_DEVASC_Learning_Badge.png" width="88" alt="Cisco DevNet Associate course badge"><br><strong>DevNet Associate</strong></a><br>Cisco Networking Academy · Course credential</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://www.credly.com/badges/90685e40-1aa6-4b7e-82e4-edffe37c26d7/public_url"><img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/linkedin_thumb_CCNASRWE__1_.png" width="88" alt="Cisco CCNA Switching, Routing, and Wireless Essentials course badge"><br><strong>CCNA: Switching, Routing, and Wireless Essentials</strong></a><br>Cisco Networking Academy · Course credential</td>
+<td align="center" width="50%"><a href="https://www.credly.com/badges/7c03c1b6-bf8d-4311-91f7-f569ea4a2c0e/public_url"><img src="https://images.credly.com/images/70d71df5-f3dc-4380-9b9d-f22513a70417/linkedin_thumb_CCNAITN__1_.png" width="88" alt="Cisco CCNA Introduction to Networks course badge"><br><strong>CCNA: Introduction to Networks</strong></a><br>Cisco Networking Academy · Course credential</td>
+</tr>
+</table>
