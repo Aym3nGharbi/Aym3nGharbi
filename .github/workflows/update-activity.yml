@@ -1,0 +1,35 @@
+name: Update public activity radar
+
+on:
+  schedule:
+    - cron: '25 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-radar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public contribution radar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_activity.py
+      - name: Commit only a changed chart
+        run: |
+          git add assets/activity-radar.svg
+          if git diff --cached --quiet; then
+            echo "No activity change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh public activity radar"
+          git push origin HEAD:main
