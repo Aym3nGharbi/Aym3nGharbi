@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 OUT = Path(__file__).resolve().parents[1] / "assets" / "animations"
 W, H = 800, 280
-STEP_MS = 84
+STEP_MS = 102
 NAVY = "#080f1c"
 BLUE = "#102638"
 GRID = "#17384c"
