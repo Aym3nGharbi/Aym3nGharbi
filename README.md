@@ -2,36 +2,52 @@
 
 # Aymen Gharbi
 
-**Telecommunications & Cybersecurity Engineer**
+**Cybersecurity Engineering Student**
 
-I explore how systems work, how security failures occur, and how engineering can make technology more resilient. My work connects networks, cloud infrastructure, security operations, software development and AI-assisted analysis through practical projects and documented experiments.
+I focus on security operations, identity and access security, cloud infrastructure, and application security. Through hands-on projects, I investigate security weaknesses, build defensive solutions, automate security assessments, and validate results with technical evidence.
 
 > I learn by building, understand by experimenting, and improve through evidence.
 
-[Personal Portfolio](https://aym3ngharbi.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/gharbi-aymen/) · [Featured projects](#featured-engineering-projects) · [Technical domains](#technical-domains)
+[Personal Portfolio](https://aym3ngharbi.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/gharbi-aymen/) · [Featured Projects](#featured-projects) · [More Projects](#more-projects)
 
-## Featured engineering projects
+## Featured Projects
 
-<a href="https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation"><img src="assets/project-cards/alertgraph.svg" alt="AlertGraph: explainable correlation of security alerts, using Python, JavaScript and machine learning" width="560"></a>
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/project-cards/alertgraph-compact.svg" alt="Connected event nodes forming an investigation graph" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation">AlertGraph</a></strong><br><sub>Detection Engineering &amp; Security Research</sub><br>Hybrid alert correlation combines causal compatibility and machine learning into explainable attack graphs with investigation traceability.</td>
+<td width="50%" valign="top"><img src="assets/project-cards/azure-compact.svg" alt="Layered cloud network and identity controls" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure">Azure Zero Trust Infrastructure</a></strong><br><sub>Cloud &amp; Infrastructure Security</sub><br>Terraform deploys layered Azure infrastructure with identity controls, segmentation, and a web application firewall.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/project-cards/ai-lab-compact.svg" alt="Application test request passing through human review" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/AI-assisted-bug-hunting-lab">AI-Assisted Bug Hunting Lab</a></strong><br><sub>Application Security &amp; AI-Assisted Testing</sub><br>An authorized testing lab using OpenCode, Burp Suite, MCP, and HTTP analysis, with findings reviewed by a human.</td>
+<td width="50%" valign="top"><img src="assets/project-cards/wazuh-compact.svg" alt="Incident timeline moving from detection through recovery" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/Wazuh-SOC-Incident-Response-Lab">Wazuh SOC Incident Response Lab</a></strong><br><sub>Security Operations &amp; Incident Response</sub><br>A controlled SSH brute-force incident documented from Wazuh alert and evidence handling through containment and recovery verification.</td>
+</tr>
+</table>
 
-<a href="https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure"><img src="assets/project-cards/azure.svg" alt="Azure Zero Trust Infrastructure: layered cloud controls with Azure and Terraform" width="560"></a>
+## More Projects
 
-<a href="https://github.com/Aym3nGharbi/Wazuh-SOC-Incident-Response-Lab"><img src="assets/project-cards/wazuh.svg" alt="Wazuh SOC Incident Response Lab: a controlled incident from alert to recovery" width="560"></a>
+| Area | Projects |
+| --- | --- |
+| Infrastructure & security labs | [Hadoop & Kerberos Security Lab](https://github.com/Aym3nGharbi/Hadoop-Kerberos-Security-Lab) — WebHDFS identity and authorization in a lab environment. |
+| AI & security research | [IDS-AI Intrusion Detection](https://github.com/Aym3nGharbi/IDS-AI-Intrusion-Detection) — offline network traffic classification experiments. |
+| Cryptography & software engineering | [AES Crypto Project](https://github.com/Aym3nGharbi/AES-CryptoProject) — AES-128-CBC processing; [AntiqueChain](https://github.com/Aym3nGharbi/AntiqueChain-DApp) — declared ownership history on Ethereum. |
 
-<a href="https://github.com/Aym3nGharbi/IDS-AI-Intrusion-Detection"><img src="assets/project-cards/ids.svg" alt="IDS-AI: offline network traffic classification with Python, scikit-learn and XGBoost" width="560"></a>
+[Browse the full project catalogue →](https://aym3ngharbi.github.io/Portfolio/projects/)
 
-<a href="https://github.com/Aym3nGharbi/AI-assisted-bug-hunting-lab"><img src="assets/project-cards/ai-lab.svg" alt="AI-Assisted Bug Hunting Lab: responsible application-security learning with human supervision" width="560"></a>
+## Explore My Portfolio
 
-<a href="https://github.com/Aym3nGharbi/AntiqueChain-DApp"><img src="assets/project-cards/antiquechain.svg" alt="AntiqueChain: an Ethereum registry of declared ownership history" width="560"></a>
+<a href="https://aym3ngharbi.github.io/Portfolio/"><img src="assets/portfolio-preview/portfolio-preview.gif" alt="Animated capture of Aymen Gharbi's real portfolio: homepage, scrolling project catalogue, and AlertGraph case study" width="800"></a>
 
-## Technical Domains
+Explore the [full portfolio](https://aym3ngharbi.github.io/Portfolio/) for case studies, diagrams, evidence, and results. [View a still preview](assets/portfolio-preview/home.png) if you prefer no animation.
 
-- **Cloud & Infrastructure Security:** Azure, Terraform, segmentation and identity-based access in the [Zero Trust project](https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure).
-- **Security Operations:** monitoring, alert triage, evidence integrity and recovery in the [Wazuh SOC lab](https://github.com/Aym3nGharbi/Wazuh-SOC-Incident-Response-Lab).
-- **Networks & Telecommunications:** network traffic, protocols and monitoring through [IDS-AI](https://github.com/Aym3nGharbi/IDS-AI-Intrusion-Detection) and cloud networking.
-- **AI & Machine Learning for Security:** Python, scikit-learn and XGBoost experiments in [AlertGraph](https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation) and [IDS-AI](https://github.com/Aym3nGharbi/IDS-AI-Intrusion-Detection).
-- **Application Security:** responsible, human-led learning in the [AI-assisted lab](https://github.com/Aym3nGharbi/AI-assisted-bug-hunting-lab).
-- **Programming & Secure Development:** Python, JavaScript, Solidity and automated checks, including [AntiqueChain](https://github.com/Aym3nGharbi/AntiqueChain-DApp).
+## Technical Expertise
+
+| Domain | Tools and methods | Evidence |
+| --- | --- | --- |
+| Security Operations | Wazuh, SIEM, incident response, evidence handling | [Wazuh SOC lab](https://github.com/Aym3nGharbi/Wazuh-SOC-Incident-Response-Lab) |
+| Identity & Access Security | Microsoft Entra ID, Kerberos, identity-based access, authorization | [Hadoop & Kerberos](https://github.com/Aym3nGharbi/Hadoop-Kerberos-Security-Lab) · [Azure](https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure) |
+| Cloud & Infrastructure Security | Azure, Terraform, network segmentation, WAF | [Azure Zero Trust](https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure) |
+| Application Security | Burp Suite, HTTP analysis, authorized web security testing | [AI-assisted lab](https://github.com/Aym3nGharbi/AI-assisted-bug-hunting-lab) |
+| AI for Security | Python, scikit-learn, XGBoost, alert correlation | [AlertGraph](https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation) · [IDS-AI](https://github.com/Aym3nGharbi/IDS-AI-Intrusion-Detection) |
 
 ## Certifications & Credentials
 
@@ -45,3 +61,9 @@ I explore how systems work, how security failures occur, and how engineering can
 <td align="center" width="50%"><a href="https://www.credly.com/badges/7c03c1b6-bf8d-4311-91f7-f569ea4a2c0e/public_url"><img src="https://images.credly.com/images/70d71df5-f3dc-4380-9b9d-f22513a70417/linkedin_thumb_CCNAITN__1_.png" width="88" alt="Cisco CCNA Introduction to Networks course badge"><br><strong>CCNA: Introduction to Networks</strong></a><br>Cisco Networking Academy · Course credential</td>
 </tr>
 </table>
+
+## Build. Break. Defend. Improve.
+
+![Original robot mini-game: the robot assembles a system, tests it, blocks incoming threats, and upgrades it](assets/animations/cyber-lab-signature.gif)
+
+[View the still frame](assets/animations/cyber-lab-signature.png) · The four actions are build, authorized test, defend, and improve.
