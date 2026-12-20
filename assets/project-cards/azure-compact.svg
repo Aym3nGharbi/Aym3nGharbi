@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="94" viewBox="0 0 560 94"><rect x="1" y="1" width="558" height="92" rx="9" fill="#15191d" stroke="#584534"/><path d="M0 74H560M0 48H560M0 22H560" stroke="#302c28" opacity=".6"/><g fill="none" stroke="#e69459" stroke-width="2"><path d="M280 12L445 47L280 82L115 47Z"/><path d="M280 24L393 47L280 70L167 47Z"/><path d="M280 34L340 47L280 60L220 47Z"/></g><path d="M280 12V82M115 47H445" stroke="#69d6d0" stroke-width="2"/><circle cx="280" cy="47" r="8" fill="#e69459"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="126" viewBox="0 0 560 126" role="img" aria-labelledby="title desc">
+<title id="title">Azure Zero Trust defense in depth</title><desc id="desc">An application user passes a WAF and firewall into a segmented Azure network; administrator access follows a separate identity-controlled VPN path.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#67e8f9" stroke-width="1.5"/></marker></defs>
+<rect x="1" y="1" width="558" height="124" rx="10" fill="#080f1c" stroke="#28536b" stroke-width="2"/>
+<path d="M13 18H547M13 108H547" stroke="#17384c" stroke-width="1"/>
+<!-- public application path -->
+<circle cx="48" cy="66" r="22" fill="#102638" stroke="#67e8f9" stroke-width="2"/><path d="M27 66h42M48 44q-12 22 0 44M48 44q12 22 0 44" fill="none" stroke="#67e8f9" stroke-width="2"/>
+<path d="M72 66H108M164 66H203M261 66H303" fill="none" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M112 41h50v49h-50z" fill="#102638" stroke="#22d3ee" stroke-width="2"/><path d="M127 53l10-5 10 5v10q0 9-10 14-10-5-10-14Z" fill="none" stroke="#34d399" stroke-width="2"/><text x="121" y="105" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="12" font-weight="bold">WAF</text>
+<rect x="207" y="41" width="53" height="49" rx="5" fill="#102638" stroke="#22d3ee" stroke-width="2"/><path d="M219 54h29M219 66h29M219 78h29" stroke="#34d399" stroke-width="3"/><text x="214" y="105" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="12" font-weight="bold">FW/NSG</text>
+<!-- segmented private network -->
+<rect x="307" y="27" width="155" height="76" rx="8" fill="#102638" stroke="#28536b" stroke-width="2" stroke-dasharray="5 3"/><path d="M385 29v72" stroke="#28536b" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="318" y="44" width="55" height="40" rx="4" fill="#17384c" stroke="#67e8f9" stroke-width="2"/><path d="M329 56h33M329 64h33M329 72h23" stroke="#34d399" stroke-width="2"/>
+<rect x="397" y="44" width="52" height="40" rx="4" fill="#17384c" stroke="#34d399" stroke-width="2"/><path d="M409 53h27v21h-27zM413 62h19" fill="none" stroke="#67e8f9" stroke-width="2"/>
+<text x="342" y="117" fill="#a9c2d4" font-family="Arial,sans-serif" font-size="11">AZURE SEGMENTS</text>
+<!-- separate admin identity path -->
+<circle cx="498" cy="35" r="9" fill="none" stroke="#67e8f9" stroke-width="2"/><path d="M481 54q17-15 34 0M498 54v18" fill="none" stroke="#67e8f9" stroke-width="2"/><path d="M481 72h-16" stroke="#34d399" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrow)"/><text x="479" y="98" fill="#a9c2d4" font-family="Arial,sans-serif" font-size="11">VPN + ID</text></svg>

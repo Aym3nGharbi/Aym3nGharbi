@@ -14,12 +14,12 @@ I focus on security operations, identity and access security, cloud infrastructu
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/project-cards/alertgraph-compact.svg" alt="Connected event nodes forming an investigation graph" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation">AlertGraph</a></strong><br><sub>Detection Engineering &amp; Security Research</sub><br>Hybrid alert correlation combines causal compatibility and machine learning into explainable attack graphs with investigation traceability.</td>
-<td width="50%" valign="top"><img src="assets/project-cards/azure-compact.svg" alt="Layered cloud network and identity controls" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure">Azure Zero Trust Infrastructure</a></strong><br><sub>Cloud &amp; Infrastructure Security</sub><br>Terraform deploys layered Azure infrastructure with identity controls, segmentation, and a web application firewall.</td>
+<td width="50%" valign="top"><img src="assets/project-cards/alertgraph-compact.svg" alt="Raw authentication, process and network alerts converge into a correlated investigation graph" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation">AlertGraph</a></strong><br><sub>Detection Engineering &amp; Security Research</sub><br>Hybrid alert correlation combines causal compatibility and machine learning into explainable attack graphs with investigation traceability.</td>
+<td width="50%" valign="top"><img src="assets/project-cards/azure-compact.svg" alt="Client traffic passes a WAF and firewall into a segmented Azure network with separate identity controlled administration" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/Azure-ZeroTrust-Infrastructure">Azure Zero Trust Infrastructure</a></strong><br><sub>Cloud &amp; Infrastructure Security</sub><br>Terraform deploys layered Azure infrastructure with identity controls, segmentation, and a web application firewall.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/project-cards/ai-lab-compact.svg" alt="Application test request passing through human review" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/AI-assisted-bug-hunting-lab">AI-Assisted Bug Hunting Lab</a></strong><br><sub>Application Security &amp; AI-Assisted Testing</sub><br>An authorized testing lab using OpenCode, Burp Suite, MCP, and HTTP analysis, with findings reviewed by a human.</td>
-<td width="50%" valign="top"><img src="assets/project-cards/wazuh-compact.svg" alt="Incident timeline moving from detection through recovery" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/Wazuh-SOC-Incident-Response-Lab">Wazuh SOC Incident Response Lab</a></strong><br><sub>Security Operations &amp; Incident Response</sub><br>A controlled SSH brute-force incident documented from Wazuh alert and evidence handling through containment and recovery verification.</td>
+<td width="50%" valign="top"><img src="assets/project-cards/ai-lab-compact.svg" alt="Browser traffic is inspected through an HTTP proxy, analyzed with AI assistance and verified by a human researcher" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/AI-assisted-bug-hunting-lab">AI-Assisted Bug Hunting Lab</a></strong><br><sub>Application Security &amp; AI-Assisted Testing</sub><br>An authorized testing lab using OpenCode, Burp Suite, MCP, and HTTP analysis, with findings reviewed by a human.</td>
+<td width="50%" valign="top"><img src="assets/project-cards/wazuh-compact.svg" alt="Controlled SSH attempts hit a Linux server; Wazuh alerts an analyst before response and recovery" width="100%"><br><strong><a href="https://github.com/Aym3nGharbi/Wazuh-SOC-Incident-Response-Lab">Wazuh SOC Incident Response Lab</a></strong><br><sub>Security Operations &amp; Incident Response</sub><br>A controlled SSH brute-force incident documented from Wazuh alert and evidence handling through containment and recovery verification.</td>
 </tr>
 </table>
 
@@ -64,6 +64,6 @@ Explore the [full portfolio](https://aym3ngharbi.github.io/Portfolio/) for case 
 
 ## Build. Break. Defend. Improve.
 
-![Original robot mini-game: the robot assembles a system, tests it, blocks incoming threats, and upgrades it](assets/animations/cyber-lab-signature.gif)
+![Cyber Lab Mission mini-game: a robot installs a server module, discovers an open access point through a test, secures it, then adds monitoring and validates the same system](assets/animations/cyber-lab-signature.gif)
 
 [View the still frame](assets/animations/cyber-lab-signature.png) · The four actions are build, authorized test, defend, and improve.

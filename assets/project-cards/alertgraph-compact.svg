@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="94" viewBox="0 0 560 94"><rect x="1" y="1" width="558" height="92" rx="9" fill="#15191d" stroke="#584534"/><path d="M0 74H560M0 48H560M0 22H560" stroke="#302c28" opacity=".6"/><g fill="none" stroke="#e69459" stroke-width="2"><path d="M55 47H158L226 25L293 47L359 25L438 47H510M158 47L226 70L293 47L359 70L438 47"/></g><g fill="#e69459"><circle cx="55" cy="47" r="5"/><circle cx="158" cy="47" r="5"/><circle cx="226" cy="25" r="5"/><circle cx="226" cy="70" r="5"/><circle cx="438" cy="47" r="5"/></g><rect x="285" y="39" width="16" height="16" fill="#15191d" stroke="#69d6d0"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="126" viewBox="0 0 560 126" role="img" aria-labelledby="title desc">
+<title id="title">AlertGraph alert correlation and attack reconstruction</title><desc id="desc">Three raw security alerts converge through correlation into a connected investigation graph.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#67e8f9" stroke-width="1.5"/></marker></defs>
+<rect x="1" y="1" width="558" height="124" rx="10" fill="#080f1c" stroke="#28536b" stroke-width="2"/>
+<path d="M13 18H547M13 108H547" stroke="#17384c" stroke-width="1"/>
+<!-- three distinct local observations -->
+<g fill="#102638" stroke="#28536b" stroke-width="2"><rect x="22" y="29" width="106" height="20" rx="4"/><rect x="22" y="53" width="106" height="20" rx="4"/><rect x="22" y="77" width="106" height="20" rx="4"/></g>
+<g fill="#f1f5f9" font-family="Arial,sans-serif" font-size="12" font-weight="bold"><text x="45" y="44">AUTH</text><text x="45" y="68">PROCESS</text><text x="45" y="92">NETWORK</text></g>
+<g fill="#e9a75b"><circle cx="34" cy="39" r="4"/><circle cx="34" cy="63" r="4"/><circle cx="34" cy="87" r="4"/></g>
+<g fill="none" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"><path d="M129 39Q158 39 177 56"/><path d="M129 63H174"/><path d="M129 87Q158 87 177 70"/><path d="M263 63H308"/></g>
+<path d="M187 31H239L262 63L239 95H187L164 63Z" fill="#102638" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="213" cy="63" r="14" fill="none" stroke="#34d399" stroke-width="3"/><path d="M205 63l6 6 12-14" fill="none" stroke="#34d399" stroke-width="3"/>
+<text x="174" y="112" fill="#a9c2d4" font-family="Arial,sans-serif" font-size="11">CORRELATE</text>
+<!-- selected, explainable graph with a clear sequence -->
+<g fill="none" stroke="#34d399" stroke-width="3" marker-end="url(#arrow)"><path d="M350 63H393"/><path d="M416 63L451 39"/><path d="M416 63L451 87"/></g>
+<g fill="#102638" stroke="#67e8f9" stroke-width="3"><circle cx="338" cy="63" r="12"/><circle cx="405" cy="63" r="12"/><circle cx="462" cy="39" r="12"/><circle cx="462" cy="87" r="12"/></g>
+<g fill="#34d399"><circle cx="338" cy="63" r="4"/><circle cx="405" cy="63" r="4"/><circle cx="462" cy="39" r="4"/><circle cx="462" cy="87" r="4"/></g>
+<path d="M484 39h44m-44 48h44" stroke="#28536b" stroke-width="3"/><text x="360" y="112" fill="#a9c2d4" font-family="Arial,sans-serif" font-size="11">INVESTIGATION GRAPH</text></svg>

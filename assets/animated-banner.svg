@@ -50,8 +50,7 @@
 
     <text x="32" y="112" font-size="39" fill="#f1f5f9" font-weight="bold">AYMEN GHARBI</text>
 
-    <text x="35" y="148" font-size="16" fill="#a9c2d4">Telecommunications &amp;</text>
-    <text x="35" y="169" font-size="16" fill="#a9c2d4">Cybersecurity Engineer</text>
+    <text x="35" y="158" font-size="16" fill="#a9c2d4">Cybersecurity Engineering Student</text>
 
     <path d="M35 194H135" stroke="#22d3ee" stroke-width="2" filter="url(#glow)"/>
 
