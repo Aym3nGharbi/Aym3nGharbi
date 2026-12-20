@@ -1,14 +1,10 @@
 ![Cyber Engineering Blueprint: Aymen Gharbi's personal engineering identity](assets/animated-banner.svg)
 
-# Aymen Gharbi
-
-**Cybersecurity Engineering Student**
-
 I focus on security operations, identity and access security, cloud infrastructure, and application security. Through hands-on projects, I investigate security weaknesses, build defensive solutions, automate security assessments, and validate results with technical evidence.
 
 > I learn by building, understand by experimenting, and improve through evidence.
 
-[Personal Portfolio](https://aym3ngharbi.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/gharbi-aymen/) · [Featured Projects](#featured-projects) · [More Projects](#more-projects)
+[Personal Portfolio](https://aym3ngharbi.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/gharbi-aymen/) · [Featured Projects](#featured-projects)
 
 ## Featured Projects
 
@@ -23,21 +19,13 @@ I focus on security operations, identity and access security, cloud infrastructu
 </tr>
 </table>
 
-## More Projects
-
-| Area | Projects |
-| --- | --- |
-| Infrastructure & security labs | [Hadoop & Kerberos Security Lab](https://github.com/Aym3nGharbi/Hadoop-Kerberos-Security-Lab) — WebHDFS identity and authorization in a lab environment. |
-| AI & security research | [IDS-AI Intrusion Detection](https://github.com/Aym3nGharbi/IDS-AI-Intrusion-Detection) — offline network traffic classification experiments. |
-| Cryptography & software engineering | [AES Crypto Project](https://github.com/Aym3nGharbi/AES-CryptoProject) — AES-128-CBC processing; [AntiqueChain](https://github.com/Aym3nGharbi/AntiqueChain-DApp) — declared ownership history on Ethereum. |
-
 [Browse the full project catalogue →](https://aym3ngharbi.github.io/Portfolio/projects/)
 
 ## Explore My Portfolio
 
 <a href="https://aym3ngharbi.github.io/Portfolio/"><img src="assets/portfolio-preview/portfolio-preview.gif" alt="Animated capture of Aymen Gharbi's real portfolio: homepage, scrolling project catalogue, and AlertGraph case study" width="800"></a>
 
-Explore the [full portfolio](https://aym3ngharbi.github.io/Portfolio/) for case studies, diagrams, evidence, and results. [View a still preview](assets/portfolio-preview/home.png) if you prefer no animation.
+Explore the [full portfolio](https://aym3ngharbi.github.io/Portfolio/) for case studies, diagrams, evidence, and results.
 
 ## Technical Expertise
 
@@ -65,5 +53,3 @@ Explore the [full portfolio](https://aym3ngharbi.github.io/Portfolio/) for case 
 ## Build. Break. Defend. Improve.
 
 ![Cyber Lab Mission mini-game: a robot installs a server module, discovers an open access point through a test, secures it, then adds monitoring and validates the same system](assets/animations/cyber-lab-signature.gif)
-
-[View the still frame](assets/animations/cyber-lab-signature.png) · The four actions are build, authorized test, defend, and improve.
